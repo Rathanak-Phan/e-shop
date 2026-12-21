@@ -11,13 +11,13 @@
 .header {
     width: 100%;
     height: auto;
-    background-color: antiquewhite;
+    /* background-color: antiquewhite; */
 }
 
 .header .top-bar {
     width: 100%;
     height: 70px;
-    background-color: aqua;
+    /* background-color: aqua; */
     display: flex;
     justify-content: center;
 }
@@ -36,7 +36,7 @@
 
 .vertical-line {
     width: 2px;
-    height: 50px;
+    height: 40px;
     background-color: gray;
 }
 
@@ -75,3 +75,112 @@
     gap: 15px;
     font-size: 20px;
 }
+
+.main-header {
+    width: 100%;
+    height: 70px;
+    /* background-color: antiquewhite; */
+    display: flex;
+    justify-content: center;
+}
+
+.main-header .width {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.main-header .width .logo {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.main-header-right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.main-header-right .search-bar {
+    position: relative;
+}
+
+.main-header-right .search-bar input {
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.main-header-right .search-bar i {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    color: gray;
+}
+
+.main-header-right .cart,.main-header-right .account {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+}
+
+.main-header-right .cart i {
+    font-size: 25px;
+    color: gray;
+}
+
+.main-header-right .cart .dot {
+    position: absolute;
+    left: 25px;
+    top: -20px;
+    color: red;
+}
+
+.main-header-right .cart .cart-content::first-line {
+    color: gray;
+}
+
+.main-header-right .account i {
+    font-size: 25px;
+    color: gray;
+}
+
+.main-header-right .account .account-content::first-line {
+    color: gray;
+}
+
+.header .navigation-bar {
+    width: 100%;
+    height: 70px;
+    background-color: rgb(255, 83, 20);
+    display: flex;
+    justify-content: center;
+}
+
+.header .navigation-bar .width {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header .navigation-bar .nav-left, .header .navigation-bar .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    list-style: none;
+    color: white;
+}
+
+.header .navigation-bar .nav-left .menu{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.header .navigation-bar .nav-left i {
+    font-size: 25px;
+}
+
+
+
