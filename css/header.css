@@ -53,6 +53,37 @@
     gap: 30px;
 }
 
+/* ... */
+@media (width >= 768px) and (width < 1024px) {
+    .width {
+        padding: 0px 15px;
+    }
+
+    .vertical-line {
+        height: 30px;
+    }
+
+    .header .top-bar .width .topbar-left, 
+    .header .top-bar .width .topbar-right {
+        gap: 15px;
+    }
+    
+    .header .top-bar .topbar-left .location p,
+    .header .top-bar .topbar-left .phone p {
+        display: none;
+    }
+}
+
+@media (width < 768px) {
+    .width {
+        padding: 0px 10px;
+    }
+    
+    .header .top-bar {
+        display: none;
+    }
+}
+
 .topbar-right .luy select, .topbar-right .language select {
     outline: none;
     border: none;
@@ -150,6 +181,46 @@
     color: gray;
 }
 
+@media (width >= 768px) and (width < 1024px) {
+    .main-header .account .account-content,
+    .main-header .cart .cart-content {
+        display: none;
+    }
+
+    .main-header .main-header-right {
+        gap: 15px;
+    }
+}
+
+@media (width < 768px) {
+    .main-header .width .logo {
+        font-size: 20px;
+    }
+
+    .main-header .main-header-right .search-bar input {
+        padding: 5px;
+    } 
+
+    .main-header .main-header-right .search-bar i {
+        top: 7.5px;
+        right: 5px;
+    }
+    
+    .main-header .main-header-right .cart,
+    .main-header .main-header-right .vertical-line,
+    .main-header .main-header-right .account-content {
+        display: none;
+    }
+
+    .main-header .main-header-right {
+        gap: 15px;
+    }
+
+    .header .main-header {
+        height: 50px;
+    }
+}
+
 .header .navigation-bar {
     width: 100%;
     height: 70px;
@@ -182,5 +253,32 @@
     font-size: 25px;
 }
 
+.header .navigation-bar .width > i {
+    font-size: 25px;
+    color: white;
+    display: none;
+}
+
+@media (width >= 768px) and (width < 1024px) {
+    .header .navigation-bar .nav-left, 
+    .header .navigation-bar .nav-right {
+        gap: 30px;
+    }
+}
+
+@media (width < 768px) {
+    .header .navigation-bar .nav-left, 
+    .header .navigation-bar .nav-right {
+        display: none;
+    }
+
+    .header .navigation-bar .width > i {
+        display: block;
+    }
+
+    .header .navigation-bar {
+        height: 50px;
+    }
+}
 
 
