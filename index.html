@@ -216,6 +216,38 @@
                     </div>
               </div>
         </section>
+
+        <!-- Add swiper -->
+        <section class="featured-products">
+            <div class="width">
+                <div class="title-part">
+                    <div class="title">Featured products</div>
+                    <a href="">View all</a>
+                </div>
+
+                <div class="swiper-container">
+                    <div class="swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <img src="https://www.acledabank.com.kh/kh/assets/image/banner-digitalbankloan-eng.jpg" alt="">
+                            </div>
+                            <div class="swiper-slide">Resize me!</div>
+                            <div class="swiper-slide">Resize me!</div>
+                            <div class="swiper-slide">Resize me!</div>
+                            <div class="swiper-slide">Resize me!</div>
+                            <div class="swiper-slide">Resize me!</div>
+                            <div class="swiper-slide">Resize me!</div>
+                            <div class="swiper-slide">Resize me!</div>
+                            <div class="swiper-slide">Resize me!</div>
+                            <div class="swiper-slide">Resize me!</div>
+                        </div>
+                        <div class="swiper-button-next"></div>
+                        <div class="swiper-button-prev"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- ==================== Phean Sothyvann ============================== -->
         <section class="Two-card">
             <div class="card1">
@@ -234,5 +266,34 @@
     <footer>
 
     </footer>
+
+
+    <!-- Ham pas -->
+     <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+      var swiper = new Swiper('.swiper', {
+        slidesPerView: 3,
+        direction: getDirection(),
+        navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+        on: {
+          resize: function () {
+            swiper.changeDirection(getDirection());
+          },
+        },
+      });
+
+      function getDirection() {
+        var windowWidth = window.innerWidth;
+        var direction = window.innerWidth <= 760 ? 'vertical' : 'horizontal';
+
+        return direction;
+      }
+    </script>
 </body>
 </html>
