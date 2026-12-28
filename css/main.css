@@ -134,6 +134,123 @@ section-img.product.price{
     font-size: 20px;
     
 }
+/* ===================Phean Sothyvann========================= */
+/* 2 cards*/
+.Two-card{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.Two-card> .card1{
+    width: 45%;
+    height: 400px;
+    /* border: 1px black solid; */
+    margin-left: 200px;
+    padding-top: 120px;
+    padding-left: 60px;
+    border-radius: 10px;
+    background: url(' https://imgs.search.brave.com/p1jnHWd7IH1s2CC_b_dVigS1mXZ5lxrYBaQdHAQbio8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wMTAv/NzE4LzU5NS9zbWFs/bC9ncmFkaWVudC1i/bHVlLWZsdWlkLWFi/c3RyYWN0LWJhY2tn/cm91bmQtZnJlZS12/ZWN0b3IuanBn');
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+.Two-card> .card1> h3{
+    font-size: xx-large;
+    margin-bottom: 10px;
+}
+.Two-card> .card1> p{
+    color: gray;
+    margin-bottom: 30px;
+}
+.Two-card> .card1> button{
+    padding: 13px 35px;
+    border: none;
+    background-color: tomato;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+}
+.Two-card> .card2{
+    width: 30%;
+    height: 400px;
+    /* border: 1px black solid; */
+    margin-left: -150px;
+    margin-right: 100px;
+    padding-top: 100px;
+    padding-left: 60px;
+    border-radius: 10px;
+    background: url(' https://imgs.search.brave.com/T6G28nDFA4uLBOlVQXNNdJY2JJAykdg9UUY9HHjxBtg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/bWFnbmlmaWMuY29t/L3ByZW1pdW0tcGhv/dG8vYWJzdHJhY3Qt/YmFja2dyb3VuZC1k/ZXNpZ24taW1hZ2Vz/LXdhbGxwYXBlci1h/aS1nZW5lcmF0ZWRf/MTAwNzUyMS0yMTM0/LmpwZz9nYT1HQTEu/MS45OTM2MjY3MDIu/MTc5ODQxNzY5MCZz/ZW10PWFpc19oeWJy/aWQmdz03NDAmcT04/MA');
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+.Two-card> .card2> h3{
+    font-size: xx-large;
+    margin-bottom: 10px;
+}
+.Two-card> .card2> p{
+    color: gray;
+    margin-bottom: 30px;
+}
+.Two-card> .card2> button{
+    padding: 13px 35px;
+    border: none;
+    background-color: tomato;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+}
+/* Responsive */
 
+@media (width >= 768px ) and (width < 1024px){
+    .Two-card{
+        display: flex;
+        justify-content: space-between;
+        
+    }
+    .Two-card> .card1{
+        width: 50%;
+        margin-left: 20px;
+    }
+    .Two-card> .card2{
+        width: 43%;
+        margin-right: 20px;
+    }
+}
+@media (width < 768px){
+    .Two-card{
+        margin-top: 100px;
+        display: flex;
+        display: block;
+    }
+    .Two-card> .card1{
+        margin-left: 10px;
+        margin-right: 10px;
+        width: 100%;
+        height: 300px;
+        padding-top: 50px;
+        padding-left: 40px;
+        margin-bottom: 10px;
+    }
+    .Two-card> .card1> h3{
+        font-size: x-large;
+    }
+    .Two-card> .card2{
+        margin-right: 10px;
+        margin-left: 10px
+    }
+    .Two-card> .card2{
+        margin-left: 10px;
+        margin-right: 10px;
+        width: 100%;
+        height: 300px;
+        padding-top: 50px;
+        padding-left: 40px;
+        margin-bottom: 10px;
 
-
+    }
+    .Two-card> .card2> h3{
+        font-size: x-large;
+    }
+}
