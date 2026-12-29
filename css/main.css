@@ -310,3 +310,18 @@ section-img.product.price{
         font-size: x-large;
     }
 }
+
+.product{
+    display: flex;
+    justify-content: center;
+    background-color: aqua;
+
+}
+.product .width{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    
+    
+
+}
