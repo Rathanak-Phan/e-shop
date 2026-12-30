@@ -327,3 +327,31 @@ section-img.product.price{
 }
 
 /* .... */
+
+.best-seller .width{
+   display: flex;
+   grid-template-columns: 2fr 1fr;
+   gap: 30px;
+
+}
+
+
+.best-seller .bsl-left{
+    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    justify-content: space-between;
+
+}
+.bsl-left .bsl-card {
+    grid-template-columns: repeat(3, 1fr);
+}
+.bsl-left .bsl-card .card-img{
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    width: 200px; 
+}
+
+
+
+
