@@ -1,365 +1,449 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>E-Shop</title>
-    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/header.css" />
 
     <!-- link icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
-    <link rel="stylesheet" href="css/main.css">
-</head>
-<body>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+      integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
     <header class="header">
-        <div class="top-bar">
-            <div class="width">
-                <div class="topbar-left">
-                    <div class="location">
-                        <i class="fa-solid fa-location-dot"></i>
-                        <p>123 main street, ETEC Center</p>
-                    </div>
-                    <div class="vertical-line"></div>
-                    <div class="phone">
-                        <i class="fa-solid fa-phone"></i>
-                        <p>+855| 088000000</p>
-                    </div>
-                </div>
-                <div class="topbar-right">
-                    <div class="luy">
-                        <select name="" id="">
-                            <option value="">USD <i class="fa-solid fa-chevron-down"></i></option>
-                            <option value="">Riel</option>
-                            <option value="">Riel</option>
-                            <option value="">Riel</option>
-                            <option value="">Riel</option>
-                            <option value="">Riel</option>
-                        </select>
-                    </div>
-                    <div class="vertical-line"></div>
-                    <div class="language">
-                        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Great_Britain_%281707%E2%80%931800%29.svg/1280px-Flag_of_Great_Britain_%281707%E2%80%931800%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" alt="">
-                        <select name="" id="">
-                            <option value="">
-                                <p>English</p>
-                                <i class="fa-solid fa-chevron-down"></i>
-                            </option>
-                            <option value="">Khmer</option>
-                            <option value="">Cambodia</option>
-                            <option value="">Khmer</option>
-                            <option value="">Khmer</option>
-                            <option value="">Khmer</option>
-                        </select>
-                    </div>
-                    <div class="vertical-line"></div>
-                    <div class="social-media">
-                        <i class="fa-brands fa-facebook-f"></i>
-                        <i class="fa-brands fa-twitter"></i>
-                        <i class="fa-brands fa-instagram"></i>
-                    </div>
-                </div>
+      <div class="top-bar">
+        <div class="width">
+          <div class="topbar-left">
+            <div class="location">
+              <i class="fa-solid fa-location-dot"></i>
+              <p>123 main street, ETEC Center</p>
             </div>
+            <div class="vertical-line"></div>
+            <div class="phone">
+              <i class="fa-solid fa-phone"></i>
+              <p>+855| 088000000</p>
+            </div>
+          </div>
+          <div class="topbar-right">
+            <div class="luy">
+              <select name="" id="">
+                <option value="">
+                  USD <i class="fa-solid fa-chevron-down"></i>
+                </option>
+                <option value="">Riel</option>
+                <option value="">Riel</option>
+                <option value="">Riel</option>
+                <option value="">Riel</option>
+                <option value="">Riel</option>
+              </select>
+            </div>
+            <div class="vertical-line"></div>
+            <div class="language">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Great_Britain_%281707%E2%80%931800%29.svg/1280px-Flag_of_Great_Britain_%281707%E2%80%931800%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+                alt=""
+              />
+              <select name="" id="">
+                <option value="">
+                  <p>English</p>
+                  <i class="fa-solid fa-chevron-down"></i>
+                </option>
+                <option value="">Khmer</option>
+                <option value="">Cambodia</option>
+                <option value="">Khmer</option>
+                <option value="">Khmer</option>
+                <option value="">Khmer</option>
+              </select>
+            </div>
+            <div class="vertical-line"></div>
+            <div class="social-media">
+              <i class="fa-brands fa-facebook-f"></i>
+              <i class="fa-brands fa-twitter"></i>
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+          </div>
         </div>
+      </div>
 
-        <div class="main-header">
-            <div class="width">
-                <div class="logo">E-Shop</div>
+      <div class="main-header">
+        <div class="width">
+          <div class="logo">E-Shop</div>
 
-                <div class="main-header-right">
-                    <div class="search-bar">
-                        <input type="text" placeholder="Search products...">
-                        <i class="fa-solid fa-magnifying-glass"></i>
-                    </div>
-                    <div class="cart">
-                        <i class="fa-solid fa-cart-shopping"></i>
-                        <i class="dot"> . </i>
-                        <div class="cart-content">
-                            <p>Cart</p>
-                            <p>$ 15, 000</p>
-                        </div>
-                    </div>
-                    <div class="vertical-line"></div>
-                    <div class="account">
-                        <i class="fa-regular fa-user"></i>
-                        <div class="account-content">
-                            <p>User One</p>
-                            <p>Account</p>
-                        </div>
-                    </div>
-                </div>
+          <div class="main-header-right">
+            <div class="search-bar">
+              <input type="text" placeholder="Search products..." />
+              <i class="fa-solid fa-magnifying-glass"></i>
             </div>
+            <div class="cart">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <i class="dot"> . </i>
+              <div class="cart-content">
+                <p>Cart</p>
+                <p>$ 15, 000</p>
+              </div>
+            </div>
+            <div class="vertical-line"></div>
+            <div class="account">
+              <i class="fa-regular fa-user"></i>
+              <div class="account-content">
+                <p>User One</p>
+                <p>Account</p>
+              </div>
+            </div>
+          </div>
         </div>
+      </div>
 
-        <nav class="navigation-bar">
-            <div class="width">
-                <i class="fa-solid fa-bars"></i>
-                
+      <nav class="navigation-bar">
+        <div class="width">
+          <i class="fa-solid fa-bars"></i>
 
-                <ul class="nav-left">
-                    <li class="menu">
-                        <i class="fa-solid fa-bars"></i>
-                        All Categories
-                    </li>
-                    <li>Products</li>
-                    <li>Blog</li>
-                    <li>Contact</li>
-                </ul>
-                
-                <ul class="nav-right">
-                    <li>LIMIT SALE</li>
-                    <li>Best Seller</li>
-                    <li>New Arrival</li>
-                </ul>
-            </div>
-        </nav>
+          <ul class="nav-left">
+            <li class="menu">
+              <i class="fa-solid fa-bars"></i>
+              All Categories
+            </li>
+            <li>Products</li>
+            <li>Blog</li>
+            <li>Contact</li>
+          </ul>
+
+          <ul class="nav-right">
+            <li>LIMIT SALE</li>
+            <li>Best Seller</li>
+            <li>New Arrival</li>
+          </ul>
+        </div>
+      </nav>
     </header>
 
     <main>
-        <section class="hero-section">
-            <div class="width">
-                <div class="hero-container">
-                    <div class="hero-content">
-                        <h2>Your One-Stock Electronic Market</h2>
-                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vel dignissimos perferendis delectus temporibus.</p>
-                        <button>Shop now</button>
-                    </div>
-                </div>
-                <div class="hero-description">
-                    <div class="card">
-                        <i class="fa-solid fa-headset"></i>
-                        <div class="card-content">
-                            <h4>Responsive</h4>
-                            <p>Customer service available 24/7</p>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <i class="fa-solid fa-headset"></i>
-                        <div class="card-content">
-                            <h4>Responsive</h4>
-                            <p>Customer service available 24/7</p>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <i class="fa-solid fa-headset"></i>
-                        <div class="card-content">
-                            <h4>Responsive</h4>
-                            <p>Customer service available 24/7</p>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <i class="fa-solid fa-headset"></i>
-                        <div class="card-content">
-                            <h4>Responsive</h4>
-                            <p>Customer service available 24/7</p>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-        <section class="section1">
-              <div class="width">
-                    <div class="section-title">
-                        <h2 class="h">Featured Products</h2>
-                    </div>
-                    <div class="section-img">
-                        <div class="product">
-                            <img src="https://www.machines.com.my/cdn/shop/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-1__GBEN_bb64db6e-c39f-48fc-a0d4-ff090afb0e25.jpg?v=1705481348&width=1920">
-                            <p>Iphone</p>
-                            <div class="text">
-                                Lorem ipsum dolor sit amet consectetur, adipisicing elit.
-                            </div>
-                            <div class="price">
-                                $999.00
-                            </div>
-                        </div>
-                        <div class="product">
-                            <img src="https://media.wired.com/photos/67e5bd328eceed9f2cae96f3/master/w_1600%2Cc_limit/Razer-Blade-16-2025-Laptop-(front)-Reviewer-Photo-SOURCE-Luke-Larsen.jpg">
-                            <p>Computer</p>
-                            <div class="text">
-                                Lorem ipsum dolor sit amet consectetur, adipisicing elit.
-                            </div>
-                            <div class="price">
-                                $999.00
-                            </div>
-                        </div>
-                        <div class="product">
-                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYioD4muwTYATLOS9-nT8cGMgYi_UFjfNmyb3e3iIBdw&s=10">
-                            <p>Camera</p>
-                            <div class="text">
-                                Lorem ipsum dolor sit amet consectetur, adipisicing elit.
-                            </div>
-                            <div class="price">
-                                $999.00
-                            </div>
-                        </div>
-                        <div class="product">
-                            <img src="https://www.infiniarc.com/theme_infiniarc/static/src/images/new_menu_imgs/build%20your%20own.jpg">
-                            <p>Pc gaming</p>
-                            <div class="text">
-                                Lorem ipsum dolor sit amet consectetur, adipisicing elit.
-                            </div>
-                            <div class="price">
-                                $999.00
-                            </div>
-                        </div>
-                        <div class="product">
-                            <img src="https://elementelectronics.com/wp-content/uploads/2026/01/3_Monitor_24in_Angle.png">
-                            <p>Monitor</p>
-                            <div class="text">
-                                Lorem ipsum dolor sit amet consectetur, adipisicing elit.
-                            </div>
-                            <div class="price">
-                                $157.00
-                            </div>
-                        </div>
-                    </div>
-              </div>
-        </section>
-
-        <!-- Add swiper -->
-        <section class="featured-products">
-            <div class="width">
-                <div class="title-part">
-                    <div class="title">Featured products</div>
-                    <a href="">View all</a>
-                </div>
-
-                <div class="swiper-container">
-                    <div class="swiper">
-                        <div class="swiper-wrapper">
-                            <div class="swiper-slide">
-                                <img src="https://www.acledabank.com.kh/kh/assets/image/banner-digitalbankloan-eng.jpg" alt="">
-                            </div>
-                            <div class="swiper-slide">Resize me!</div>
-                            <div class="swiper-slide">Resize me!</div>
-                            <div class="swiper-slide">Resize me!</div>
-                            <div class="swiper-slide">Resize me!</div>
-                            <div class="swiper-slide">Resize me!</div>
-                            <div class="swiper-slide">Resize me!</div>
-                            <div class="swiper-slide">Resize me!</div>
-                            <div class="swiper-slide">Resize me!</div>
-                            <div class="swiper-slide">Resize me!</div>
-                        </div>
-                        <div class="swiper-button-next"></div>
-                        <div class="swiper-button-prev"></div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== Phean Sothyvann ============================== -->
-        <section class="Two-card">
-            <div class="card1">
-                <h3>Free Shopping <br> Everywhere!</h3>
-                <p>Special For Orders Over $500.00 worldwide <br> Available throughout May & June 2023</p>
-                <button>Shop Now</button>
-            </div>
-            <div class="card2">
-                <h3>Black Friday <br> Clearence</h3>
-                <p>Up to 80% promo for all products!</p>
-                <button>Shop Now</button>
-            </div>
-        </section>
-        <!-- Polreth -->
-        <section class="product">
-            <div class="width">
-                <div class="sale">
-                    <h2>Spring Sale</h2>
-                    <p class="time">00 : 03 : 40 : 12</p>
-                    <p>Day : Hour : Minutes : Seconds</p>
-                    <button class="btn">Shop Now</button>
-
-
-                </div>
-                <article class="deal">
-                    <b>10%</b>
-                    <img src="https://www.pricerite.com.hk/_next/image?url=https%3A%2F%2Fimages.cdn.australia-southeast1.gcp.commercetools.com%2Fdec46c83-28ab-44b8-9deb-086e1e319449%2F264851_hero_image_20-xdVXwlcA.jpg&w=3840&q=70" alt="">
-                    <h4>Television</h4>
-                    <span>Smart Tv Oled 43 inch 4k HD</span>
-                    <p class="price">$4,599.00 <del>$5,050.00</del></p>
-                    <p class="stock"> 50 available</p>
-
-
-
-
-                </article>
-                <article class="deal-left">
-                    <b>50%</b>
-                    <img src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/original/electrobotic/492408259/3/lr5tG-y_HB-492408259-4.jpg" alt="">
-                    <h4>Camera</h4>
-                    <span>Fly more combo drone Sjrc F22s 4K pro</span>
-                    <p class="price">$819.00 <del>1,638.00</del></p>
-                    <p class="stock">Limited Stock</p>
-                </article>
-            </div>
-            
-
-        </section>
-
-        <!-- Met Sievmey -->
-
-    <section class="best-seller">
+      <section class="hero-section">
         <div class="width">
-            <div class="bsl-title">
-                <h1>Best Seller</h1>
-                    <a href="">View all
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </a>     
+          <div class="hero-container">
+            <div class="hero-content">
+              <h2>Your One-Stock Electronic Market</h2>
+              <p>
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vel
+                dignissimos perferendis delectus temporibus.
+              </p>
+              <button>Shop now</button>
             </div>
-            
-            <!-- left side -->
-            <div class="bsl-left">
-                <div class="bsl-card">
-                    <div class="card-img">
-                        <img src="https://i.pinimg.com/736x/18/cf/ba/18cfba824bfb1d432067f4e141f9c5ca.jpg" alt="">
-                        <img src="https://i.pinimg.com/736x/69/f8/66/69f8664eb54f1d01d8f62e695f7585e7.jpg" alt="">
-                        <img src="https://i.pinimg.com/1200x/52/53/61/5253612529f8ecadb977c5cbce249b9d.jpg" alt="">
-                        <img src="https://i.pinimg.com/736x/5b/f2/98/5bf2987fcfe3436bba4a53b278eb53a6.jpg" alt="">
-                        <img src="https://i.pinimg.com/736x/5b/f2/98/5bf2987fcfe3436bba4a53b278eb53a6.jpg" alt="">
-                        <img src="https://i.pinimg.com/736x/5b/f2/98/5bf2987fcfe3436bba4a53b278eb53a6.jpg" alt="">
-                        <p>audio</p>
-                        <a href="">Lorem ipsum, dolor sit amet consectetur adipisicing.</a>
-                        <i class="fa-solid fa-star"></i>
-                        <p>1000$</p>
-                    </div>
-                    <div class="card-icon">
-                        <i class="fa-solid fa-cart-shopping"></i>
-                        <i class="fa-regular fa-heart"></i>
-                        <i class="fa-solid fa-share-nodes"></i>    
-                    </div>
-                </div>
+          </div>
+          <div class="hero-description">
+            <div class="card">
+              <i class="fa-solid fa-headset"></i>
+              <div class="card-content">
+                <h4>Responsive</h4>
+                <p>Customer service available 24/7</p>
+              </div>
             </div>
-            <!-- right-side -->
-            <div class="bsl-right">
-                <img src="https://i.pinimg.com/736x/f1/5c/43/f15c43dff054e784fc074935b6cb2d29.jpg" alt="">
-                <h2>Buy One Get One Free</h2>
-                <p>50%off promo for all head phone and ear phone</p>
-                <button class="bsl-btt">Shop Now</button>
+            <div class="card">
+              <i class="fa-solid fa-headset"></i>
+              <div class="card-content">
+                <h4>Responsive</h4>
+                <p>Customer service available 24/7</p>
+              </div>
             </div>
+            <div class="card">
+              <i class="fa-solid fa-headset"></i>
+              <div class="card-content">
+                <h4>Responsive</h4>
+                <p>Customer service available 24/7</p>
+              </div>
+            </div>
+            <div class="card">
+              <i class="fa-solid fa-headset"></i>
+              <div class="card-content">
+                <h4>Responsive</h4>
+                <p>Customer service available 24/7</p>
+              </div>
+            </div>
+          </div>
         </div>
-    </section>
+      </section>
+      <section class="section1">
+        <div class="width">
+          <div class="section-title">
+            <h2 class="h">Featured Products</h2>
+          </div>
+          <div class="section-img">
+            <div class="product">
+              <img
+                src="https://www.machines.com.my/cdn/shop/products/iPhone_15_Pro_Max_Blue_Titanium_PDP_Image_Position-1__GBEN_bb64db6e-c39f-48fc-a0d4-ff090afb0e25.jpg?v=1705481348&width=1920"
+              />
+              <p>Iphone</p>
+              <div class="text">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+              </div>
+              <div class="price">$999.00</div>
+            </div>
+            <div class="product">
+              <img
+                src="https://media.wired.com/photos/67e5bd328eceed9f2cae96f3/master/w_1600%2Cc_limit/Razer-Blade-16-2025-Laptop-(front)-Reviewer-Photo-SOURCE-Luke-Larsen.jpg"
+              />
+              <p>Computer</p>
+              <div class="text">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+              </div>
+              <div class="price">$999.00</div>
+            </div>
+            <div class="product">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYioD4muwTYATLOS9-nT8cGMgYi_UFjfNmyb3e3iIBdw&s=10"
+              />
+              <p>Camera</p>
+              <div class="text">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+              </div>
+              <div class="price">$999.00</div>
+            </div>
+            <div class="product">
+              <img
+                src="https://www.infiniarc.com/theme_infiniarc/static/src/images/new_menu_imgs/build%20your%20own.jpg"
+              />
+              <p>Pc gaming</p>
+              <div class="text">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+              </div>
+              <div class="price">$999.00</div>
+            </div>
+            <div class="product">
+              <img
+                src="https://elementelectronics.com/wp-content/uploads/2026/01/3_Monitor_24in_Angle.png"
+              />
+              <p>Monitor</p>
+              <div class="text">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+              </div>
+              <div class="price">$157.00</div>
+            </div>
+          </div>
+        </div>
+      </section>
 
+      <!-- Add swiper -->
+      <section class="featured-products">
+        <div class="width">
+          <div class="title-part">
+            <div class="title">Featured products</div>
+            <a href="">View all</a>
+          </div>
+
+          <div class="swiper-container">
+            <div class="swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <img
+                    src="https://www.acledabank.com.kh/kh/assets/image/banner-digitalbankloan-eng.jpg"
+                    alt=""
+                  />
+                </div>
+                <div class="swiper-slide">Resize me!</div>
+                <div class="swiper-slide">Resize me!</div>
+                <div class="swiper-slide">Resize me!</div>
+                <div class="swiper-slide">Resize me!</div>
+                <div class="swiper-slide">Resize me!</div>
+                <div class="swiper-slide">Resize me!</div>
+                <div class="swiper-slide">Resize me!</div>
+                <div class="swiper-slide">Resize me!</div>
+                <div class="swiper-slide">Resize me!</div>
+              </div>
+              <div class="swiper-button-next"></div>
+              <div class="swiper-button-prev"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== Phean Sothyvann ============================== -->
+      <section class="Two-card">
+        <div class="card1">
+          <h3>
+            Free Shopping <br />
+            Everywhere!
+          </h3>
+          <p>
+            Special For Orders Over $500.00 worldwide <br />
+            Available throughout May & June 2023
+          </p>
+          <button>Shop Now</button>
+        </div>
+        <div class="card2">
+          <h3>
+            Black Friday <br />
+            Clearence
+          </h3>
+          <p>Up to 80% promo for all products!</p>
+          <button>Shop Now</button>
+        </div>
+      </section>
+      <!-- Polreth -->
+      <section class="product">
+        <div class="width">
+          <div class="sale">
+            <h2>Spring Sale</h2>
+            <p class="time">00 : 03 : 40 : 12</p>
+            <p>Day : Hour : Minutes : Seconds</p>
+            <button class="btn">Shop Now</button>
+          </div>
+          <article class="deal">
+            <b>10%</b>
+            <img
+              src="https://www.pricerite.com.hk/_next/image?url=https%3A%2F%2Fimages.cdn.australia-southeast1.gcp.commercetools.com%2Fdec46c83-28ab-44b8-9deb-086e1e319449%2F264851_hero_image_20-xdVXwlcA.jpg&w=3840&q=70"
+              alt=""
+            />
+            <h4>Television</h4>
+            <span>Smart Tv Oled 43 inch 4k HD</span>
+            <p class="price">$4,599.00 <del>$5,050.00</del></p>
+            <p class="stock">50 available</p>
+          </article>
+          <article class="deal-left">
+            <b>50%</b>
+            <img
+              src="https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/original/electrobotic/492408259/3/lr5tG-y_HB-492408259-4.jpg"
+              alt=""
+            />
+            <h4>Camera</h4>
+            <span>Fly more combo drone Sjrc F22s 4K pro</span>
+            <p class="price">$819.00 <del>1,638.00</del></p>
+            <p class="stock">Limited Stock</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Met Sievmey -->
+
+      <section class="best-seller">
+        <div class="width">
+          <div class="bsl-title">
+            <h1>Best Seller</h1>
+            <a href=""
+              >View all
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <!-- left side -->
+          <div class="bsl-left">
+            <div class="bsl-card">
+              <div class="card-img">
+                <img
+                  src="https://i.pinimg.com/736x/18/cf/ba/18cfba824bfb1d432067f4e141f9c5ca.jpg"
+                  alt=""
+                />
+                <img
+                  src="https://i.pinimg.com/736x/69/f8/66/69f8664eb54f1d01d8f62e695f7585e7.jpg"
+                  alt=""
+                />
+                <img
+                  src="https://i.pinimg.com/1200x/52/53/61/5253612529f8ecadb977c5cbce249b9d.jpg"
+                  alt=""
+                />
+                <img
+                  src="https://i.pinimg.com/736x/5b/f2/98/5bf2987fcfe3436bba4a53b278eb53a6.jpg"
+                  alt=""
+                />
+                <img
+                  src="https://i.pinimg.com/736x/5b/f2/98/5bf2987fcfe3436bba4a53b278eb53a6.jpg"
+                  alt=""
+                />
+                <img
+                  src="https://i.pinimg.com/736x/5b/f2/98/5bf2987fcfe3436bba4a53b278eb53a6.jpg"
+                  alt=""
+                />
+                <p>audio</p>
+                <a href=""
+                  >Lorem ipsum, dolor sit amet consectetur adipisicing.</a
+                >
+                <i class="fa-solid fa-star"></i>
+                <p>1000$</p>
+              </div>
+              <div class="card-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <i class="fa-regular fa-heart"></i>
+                <i class="fa-solid fa-share-nodes"></i>
+              </div>
+            </div>
+          </div>
+          <!-- right-side -->
+          <div class="bsl-right">
+            <img
+              src="https://i.pinimg.com/736x/f1/5c/43/f15c43dff054e784fc074935b6cb2d29.jpg"
+              alt=""
+            />
+            <h2>Buy One Get One Free</h2>
+            <p>50%off promo for all head phone and ear phone</p>
+            <button class="bsl-btt">Shop Now</button>
+          </div>
+        </div>
+      </section>
+      <!-- Seng Vantha -->
+
+      <section class="section-fah">
+        <div class="width">
+          <div class="one">
+            <p><i class="fa-solid fa-chevron-right"></i>
+                what payment methods do you accept?</p>
+            <p> <i class="fa-solid fa-chevron-right"></i>
+                How long does the product shipping take?</p>
+            <p><i class="fa-solid fa-chevron-right"></i>
+                Do you offer international shipping?</p>
+          </div>
+          <div class="two">
+            <h1>
+                Frequently <br> Asked Questions
+            </h1>
+            <p>
+                Questions that asked the most by <br>
+                our client Get any burning questions?
+            </p>
+            <button class="btn">
+                Ask A Questions
+            </button>
+          </div>
+
+
+
+
+          <div class="three">
+            <h2> <i class="fa-solid fa-chevron-down"></i>
+              Can I track my order?
+            </h2>
+            <p>
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quam
+              similique deserunt sunt velit soluta eveniet iste maiores, sit
+              adipisci ducimus nulla nostrum beatae doloremque? Quasi et quos
+              accusamus aliquam suscipit <i class="fa-regular fa-heart"></i>!
+            </p>
+          </div>
+
+
+        </div>
+      </section>
     </main>
 
-
-    <footer>
-
-    </footer>
-
+    <footer></footer>
 
     <!-- Ham pas -->
-     <!-- Swiper JS -->
+    <!-- Swiper JS -->
     <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
 
     <!-- Initialize Swiper -->
     <script>
-      var swiper = new Swiper('.swiper', {
+      var swiper = new Swiper(".swiper", {
         slidesPerView: 3,
         direction: getDirection(),
         navigation: {
-          nextEl: '.swiper-button-next',
-          prevEl: '.swiper-button-prev',
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
         },
         on: {
           resize: function () {
@@ -370,12 +454,10 @@
 
       function getDirection() {
         var windowWidth = window.innerWidth;
-        var direction = window.innerWidth <= 760 ? 'vertical' : 'horizontal';
+        var direction = window.innerWidth <= 760 ? "vertical" : "horizontal";
 
         return direction;
       }
     </script>
-
-    
-</body>
+  </body>
 </html>
